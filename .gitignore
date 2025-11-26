@@ -1,0 +1,88 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.joblib
+*.pickle
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoint
+*.nbconvert.ipynb
+
+# -------------------------
+# Data (local only)
+# -------------------------
+data/raw/*.csv
+data/processed/*.csv
+data/features/*.csv
+data/predictions/*.csv
+# Allow small sample datasets if needed
+!data/raw/sample_*.csv
+
+# -------------------------
+# Azure ML & ML Artifacts
+# -------------------------
+aml_logs/
+azureml_logs/
+**/logs/
+mlruns/
+outputs/
+runs/
+
+# Azure CLI cache
+.azure/
+
+# -------------------------
+# Environments & Cache
+# -------------------------
+*.DS_Store
+*.log
+*.tmp
+*.temp
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# -------------------------
+# Models (large binary files)
+# -------------------------
+models/*.joblib
+models/*.pkl
+models/*.pt
+models/*.h5
+models/*.onnx
+# Keep README
+!models/README.md
+
+# -------------------------
+# Build artifacts
+# -------------------------
+dist/
+build/
+*.egg-info/
+
+# -------------------------
+# OS-specific
+# -------------------------
+Thumbs.db
+
+# -------------------------
+# Docs
+# -------------------------
+*.docx

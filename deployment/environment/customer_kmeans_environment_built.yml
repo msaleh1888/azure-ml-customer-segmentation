@@ -1,0 +1,28 @@
+conda_file:
+  channels:
+  - conda-forge
+  dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - pandas
+    - scikit-learn
+    - joblib
+    - azureml-core
+    - azureml-dataset-runtime[fuse]
+  name: customer-kmeans-batch
+creation_context:
+  created_at: '2025-11-26T17:10:05.510753+00:00'
+  created_by: Mahmoud Saleh
+  created_by_type: User
+  last_modified_at: '2025-11-26T17:10:05.510753+00:00'
+  last_modified_by: Mahmoud Saleh
+  last_modified_by_type: User
+description: Environment for customer KMeans batch endpoint (pandas, sklearn, joblib).
+id: azureml:/subscriptions/a18a4d53-aad1-490a-9651-35c10d27e9d2/resourceGroups/rg-ml/providers/Microsoft.MachineLearningServices/workspaces/ml-workspace/environments/customer-kmeans-batch-env/versions/1
+image: mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04
+name: customer-kmeans-batch-env
+os_type: linux
+resourceGroup: rg-ml
+tags: {}
+version: '1'

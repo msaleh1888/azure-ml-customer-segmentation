@@ -1,0 +1,30 @@
+code_configuration:
+  code: /subscriptions/a18a4d53-aad1-490a-9651-35c10d27e9d2/resourceGroups/rg-ml/providers/Microsoft.MachineLearningServices/workspaces/ml-workspace/codes/dee3f31f-e9dc-4654-ba4c-8ccc6cf70bf2/versions/1
+  scoring_script: batch_driver.py
+compute: azureml:/subscriptions/a18a4d53-aad1-490a-9651-35c10d27e9d2/resourceGroups/rg-ml/providers/Microsoft.MachineLearningServices/workspaces/ml-workspace/computes/cc-kmeans-batch
+creation_context:
+  created_at: '2025-11-26T17:23:43.019879+00:00'
+  created_by: Mahmoud Saleh
+  last_modified_at: '2025-11-26T17:23:43.019869+00:00'
+endpoint_name: customer-kmeans-batch-env
+environment: azureml:/subscriptions/a18a4d53-aad1-490a-9651-35c10d27e9d2/resourceGroups/rg-ml/providers/Microsoft.MachineLearningServices/workspaces/ml-workspace/environments/customer-kmeans-batch-env/versions/1
+environment_variables: {}
+error_threshold: -1
+id: /subscriptions/a18a4d53-aad1-490a-9651-35c10d27e9d2/resourceGroups/rg-ml/providers/Microsoft.MachineLearningServices/workspaces/ml-workspace/batchEndpoints/customer-kmeans-batch-env/deployments/kmeans-v1
+logging_level: Info
+max_concurrency_per_instance: 1
+mini_batch_size: 100
+model: azureml:/subscriptions/a18a4d53-aad1-490a-9651-35c10d27e9d2/resourceGroups/rg-ml/providers/Microsoft.MachineLearningServices/workspaces/ml-workspace/models/customer_kmeans/versions/1
+name: kmeans-v1
+output_action: append_row
+output_file_name: predictions.csv
+properties: {}
+provisioning_state: Succeeded
+resourceGroup: rg-ml
+resources:
+  instance_count: 1
+  properties: {}
+retry_settings:
+  max_retries: 3
+  timeout: 30
+tags: {}

@@ -1,0 +1,13 @@
+auth_mode: aad_token
+defaults:
+  deployment_name: kmeans-v1
+id: /subscriptions/a18a4d53-aad1-490a-9651-35c10d27e9d2/resourceGroups/rg-ml/providers/Microsoft.MachineLearningServices/workspaces/ml-workspace/batchEndpoints/customer-kmeans-batch-env
+location: westeurope
+name: customer-kmeans-batch-env
+properties:
+  BatchEndpointCreationApiVersion: 2023-02-01-preview
+  azureml.onlineendpointid: /subscriptions/a18a4d53-aad1-490a-9651-35c10d27e9d2/resourceGroups/rg-ml/providers/Microsoft.MachineLearningServices/workspaces/ml-workspace/batchEndpoints/customer-kmeans-batch-env
+provisioning_state: Succeeded
+resourceGroup: rg-ml
+scoring_uri: https://customer-kmeans-batch-env.westeurope.inference.ml.azure.com/jobs
+tags: {}

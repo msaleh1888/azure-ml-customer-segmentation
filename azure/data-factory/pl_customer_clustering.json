@@ -1,0 +1,49 @@
+{
+  "name": "pl_customer_clustering",
+  "properties": {
+    "description": "Copy raw online retail data to curated zone for customer clustering.",
+    "activities": [
+      {
+        "name": "Copy_raw_to_curated",
+        "type": "Copy",
+        "dependsOn": [],
+        "policy": {
+          "timeout": "7.00:00:00",
+          "retry": 3,
+          "retryIntervalInSeconds": 30
+        },
+        "typeProperties": {
+          "source": {
+            "type": "DelimitedTextSource",
+            "treatEmptyAsNull": true
+          },
+          "sink": {
+            "type": "DelimitedTextSink",
+            "writeBatchSize": 10000,
+            "writeBatchTimeout": "00:01:00"
+          }
+        },
+        "inputs": [
+          {
+            "referenceName": "ds_customers_raw",
+            "type": "DatasetReference"
+          }
+        ],
+        "outputs": [
+          {
+            "referenceName": "ds_customers_curated",
+            "type": "DatasetReference"
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      "customer-segmentation",
+      "online-retail",
+      "raw-to-curated"
+    ],
+    "folder": {
+      "name": "customer-segmentation"
+    }
+  }
+}

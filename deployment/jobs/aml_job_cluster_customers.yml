@@ -1,0 +1,20 @@
+$schema: https://azuremlschemas.azureedge.net/latest/commandJob.schema.json
+type: command
+
+display_name: train_customer_kmeans
+experiment_name: customer-segmentation
+description: >
+  Train K-Means customer segmentation model on the Online Retail dataset
+  and save the joblib bundle under models/.
+
+# Code directory relative to this YAML file
+code: ../..  # project root (azure-customer-segmentation/)
+
+command: >
+  python src/training/train_kmeans.py
+
+environment:
+  conda_file: deployment/environment/conda.yml
+  image: mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:latest
+
+compute: azureml:cpu-cluster

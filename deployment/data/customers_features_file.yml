@@ -1,0 +1,13 @@
+creation_context:
+  created_at: '2025-11-26T18:10:58.241713+00:00'
+  created_by: Mahmoud Saleh
+  created_by_type: User
+  last_modified_at: '2025-11-26T18:10:58.256914+00:00'
+id: /subscriptions/a18a4d53-aad1-490a-9651-35c10d27e9d2/resourceGroups/rg-ml/providers/Microsoft.MachineLearningServices/workspaces/ml-workspace/data/customers_features_file/versions/1
+name: customers_features_file
+path: azureml://subscriptions/a18a4d53-aad1-490a-9651-35c10d27e9d2/resourcegroups/rg-ml/workspaces/ml-workspace/datastores/customer_features_store/paths/customers_with_clusters.csv
+properties: {}
+resourceGroup: rg-ml
+tags: {}
+type: uri_file
+version: '1'

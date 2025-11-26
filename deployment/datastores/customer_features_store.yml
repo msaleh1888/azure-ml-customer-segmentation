@@ -1,0 +1,10 @@
+account_name: mlpipelinestorage1
+container_name: features
+credentials: {}
+endpoint: core.windows.net
+id: /subscriptions/a18a4d53-aad1-490a-9651-35c10d27e9d2/resourceGroups/rg-ml/providers/Microsoft.MachineLearningServices/workspaces/ml-workspace/datastores/customer_features_store
+name: customer_features_store
+protocol: https
+resourceGroup: rg-ml
+tags: {}
+type: azure_blob

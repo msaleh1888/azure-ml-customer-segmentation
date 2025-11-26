@@ -1,0 +1,12 @@
+name: customer-kmeans-batch
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - pandas
+      - scikit-learn
+      - joblib
+      - azureml-core
+      - azureml-dataset-runtime[fuse]
